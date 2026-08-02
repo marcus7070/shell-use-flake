@@ -1,0 +1,44 @@
+{
+  "nodes": {
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1785571196,
+        "narHash": "sha256-KoTsyMQqnXQZq8deCEnu4QkyldkwH/bpMMhUcfMdGIw=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "148bab9c1c3c53136ecb44a6ea356a0ed5b39b06",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "shell-use": "shell-use"
+      }
+    },
+    "shell-use": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1784312498,
+        "narHash": "sha256-dBRoPAtxJoizFAjOQkVyO66kkkxOm7YnTFK8Upp0Ido=",
+        "owner": "microsoft",
+        "repo": "shell-use",
+        "rev": "3e795f336abfb05ea47986e6730f5061b72bd4eb",
+        "type": "github"
+      },
+      "original": {
+        "owner": "microsoft",
+        "repo": "shell-use",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
