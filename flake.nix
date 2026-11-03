@@ -1,10 +1,10 @@
 {
-  description = "Nix packaging for shell-use (https://github.com/microsoft/shell-use)";
+  description = "Nix packaging for Microsoft's tui-test CLI (https://github.com/microsoft/tui-test)";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     shell-use = {
-      url = "github:microsoft/shell-use";
+      url = "github:microsoft/tui-test/0.1.1";
       flake = false;
     };
   };
@@ -53,10 +53,10 @@
         in
         {
           inherit shell-use;
-          default = pkgs.runCommand "shell-use-smoke-test" {
+          default = pkgs.runCommand "tui-test-smoke-test" {
             nativeBuildInputs = [ shell-use ];
           } ''
-            shell-use usage > $out
+            tui-test usage > $out
           '';
         }
       );

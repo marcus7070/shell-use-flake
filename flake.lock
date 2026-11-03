@@ -25,16 +25,17 @@
     "shell-use": {
       "flake": false,
       "locked": {
-        "lastModified": 1784312498,
-        "narHash": "sha256-dBRoPAtxJoizFAjOQkVyO66kkkxOm7YnTFK8Upp0Ido=",
+        "lastModified": 1792773191,
+        "narHash": "sha256-2KcEbQcdU12MGxtPAr9OoasqSc1a8knMkl1Y3IHvr9M=",
         "owner": "microsoft",
-        "repo": "shell-use",
-        "rev": "3e795f336abfb05ea47986e6730f5061b72bd4eb",
+        "repo": "tui-test",
+        "rev": "76b0ab553c7c56dd30117414acb27cc5972a4707",
         "type": "github"
       },
       "original": {
         "owner": "microsoft",
-        "repo": "shell-use",
+        "ref": "0.1.1",
+        "repo": "tui-test",
         "type": "github"
       }
     }
